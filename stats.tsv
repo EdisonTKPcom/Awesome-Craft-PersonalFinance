@@ -1,0 +1,46 @@
+actualbudget/actual	30376	3357	MIT	TypeScript	2026-11-20	0
+afaneca/myfin	319	45	GPL-3.0	TypeScript	2026-10-24	0
+algirdasc/expensave	60	9	GPL-3.0	PHP	2026-11-20	0
+ananthakumaran/paisa	3237	219	AGPL-3.0	Go	2026-11-21	0
+beancount/beancount	6189	488	GPL-2.0	Python	2026-08-23	0
+beancount/beanprice	124	77	GPL-2.0	Python	2026-02-07	0
+beancount/beanquery	67	28	GPL-2.0	Python	2026-06-11	0
+beancount/fava	2605	427	MIT	Python	2026-11-15	0
+binarycodes/calculators	30	0	GPL-3.0	Java	2026-11-02	0
+budgetzero/budgetzero	656	50	AGPL-3.0	Vue	2022-08-12	0
+clawnify/OpenProperty	38	28	MIT	TypeScript	2026-11-17	0
+econumo/econumo	130	11	MIT	Go	2026-11-18	0
+eitchtee/WYGIWYH	913	52	AGPL-3.0	Python	2026-11-20	0
+ellite/wallos	8872	472	GPL-3.0	PHP	2026-11-20	0
+firefly-iii/data-importer	860	146	AGPL-3.0	PHP	2026-11-14	0
+firefly-iii/firefly-iii	25308	2409	AGPL-3.0	PHP	2026-11-14	0
+ghostfolio/ghostfolio	9746	1426	AGPL-3.0	TypeScript	2026-11-20	0
+Gnucash/gnucash	4427	1006	NOASSERTION	C	2026-11-19	0
+hledgerorg/hledger	4829	426	GPL-3.0	Haskell	2026-11-21	0
+julien-nc/cospend-nc	329	46	AGPL-3.0	PHP	2026-11-16	0
+kantorge/yaffa	114	12	MIT	PHP	2026-11-20	0
+KDE/kmymoney	213	52	not specified	C++	2026-11-21	0
+KDE/skrooge	11	4	not specified	none	2020-05-28	0
+kresusapp/kresus	344	39	AGPL-3.0	TypeScript	2026-11-11	0
+l4rm4nd/VoucherVault	516	27	GPL-3.0	HTML	2026-11-19	0
+ledger/ledger	6077	553	NOASSERTION	C++	2026-11-09	0
+maybe-finance/maybe	54187	5661	AGPL-3.0	Ruby	2025-07-24	1
+mayswind/ezbookkeeping	6104	766	MIT	Go	2026-11-20	0
+microrealestate/microrealestate	1242	416	NOASSERTION	TypeScript	2026-11-15	0
+moneymanagerex/moneymanagerex	2295	351	GPL-2.0	C++	2026-11-19	0
+nymanjens/facto	381	9	NOASSERTION	Scala	2026-11-08	0
+openbq-org/OpenBB	75608	7893	NOASSERTION	Python	2026-11-18	0
+portfolio-performance/portfolio	4181	848	EPL-1.0	Java	2026-11-18	0
+ranaroussi/yfinance	25971	3504	Apache-2.0	Python	2026-11-07	0
+Receipt-Wrangler/receipt-wrangler	300	31	not specified	Go	2026-11-21	0
+rotki/rotki	4093	794	AGPL-3.0	Python	2026-11-20	0
+sdementen/piecash	345	91	NOASSERTION	Python	2026-07-27	0
+simonwep/ocular	583	49	MIT	Vue	2026-11-10	0
+spiral-project/ihatemoney	1397	299	NOASSERTION	Python	2026-08-07	0
+spliit-app/spliit	3080	539	MIT	TypeScript	2026-11-13	0
+teelur/budget-board	901	70	AGPL-3.0	C#	2026-11-21	0
+TheAxelander/OpenBudgeteer	974	63	AGPL-3.0	C#	2026-11-05	0
+ToukirOfficial/OpenLet	0	0	AGPL-3.0	TypeScript	2026-11-03	0
+ustaxes/UsTaxes	1689	144	AGPL-3.0	TypeScript	2026-11-20	0
+we-promise/sure	16943	1487	AGPL-3.0	Ruby	2026-11-21	0
+wealthfolio/wealthfolio	9653	844	AGPL-3.0	Rust	2026-11-20	0
